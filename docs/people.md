@@ -26,7 +26,7 @@ Nick is an associate professor in the [Department of Population and Public Healt
 
 ![Portrait of Camellia Rui](assets/people/camellia-rui.jpg){ .people-portrait width="180" height="230" }
 
-**Camellia Rui** is a fifth-year PhD student in Biostatistics at USC, co-advised with Dr. Steven Gazal. She joined the lab in 2022. Her research is in statistical genetics, where she develops probabilistic methods to prioritize causal variants that alter gene expression, with the goal of understanding the genetic architecture of complex diseases at cell-type resolution. Outside of research, her favorite things are spending time with her cat Porky, eating hotpot with lab friends, and playing tennis with Eleanor.
+**Camellia Rui** is a fifth-year PhD student in Biostatistics at USC, co-advised with Dr. Steven Gazal. She joined the lab in 2022. Her research is in statistical genetics, where she develops probabilistic methods to prioritize causal variants that alter gene expression, with the goal of understanding the genetic architecture of complex diseases at cell-type resolution. Outside of research, her favorite things are spending time with her cat Porky, eating hotpot with lab friends, and playing tennis with Eleanor. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/camelliarui){ aria-label="Camellia Rui on LinkedIn" }
 
 </div>
 
