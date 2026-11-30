@@ -20,9 +20,15 @@ Nick is an associate professor in the [Department of Population and Public Healt
 ## Current Lab Members
 
 - **Matthew B. Carr, PhD** — Postdoctoral Researcher, 2023–present
-- **Camellia Rui** — PhD in Biostatistics, 2022–present
 - **Abdullah Al Nahid** — PhD in Pharmacy, 2024–present
-- **Enmian Chang** — PhD in Biostatistics, 2024–present
+
+<div id="camellia-rui" class="member-bio" markdown="1">
+
+![Portrait of Camellia Rui](assets/people/camellia-rui.jpg){ .people-portrait width="180" height="230" }
+
+**Camellia Rui** is a fifth-year PhD student in Biostatistics at USC, co-advised with Dr. Steven Gazal. She joined the lab in 2022. Her research is in statistical genetics, where she develops probabilistic methods to prioritize causal variants that alter gene expression, with the goal of understanding the genetic architecture of complex diseases at cell-type resolution. Outside of research, her favorite things are spending time with her cat Porky, eating hotpot with lab friends, and playing tennis with Eleanor.
+
+</div>
 
 <div id="xinran-wang" class="member-bio" markdown="1">
 
@@ -45,6 +51,14 @@ Nick is an associate professor in the [Department of Population and Public Healt
 ![Portrait of Yumin Wang](assets/people/yumin-wang.jpg){ .people-portrait width="180" height="180" }
 
 **Yumin Wang** is a Ph.D. student in Computational Biology and Bioinformatics whose research focuses on how genetic variation shapes gene regulation across cell types. He joined the lab in 2024. He combines statistical genetics, single-cell transcriptomics, and machine learning to study RNA kinetics and uncover mechanisms underlying complex traits and diseases. He previously earned a master’s degree in Biomedical Informatics from Harvard University. [:fontawesome-brands-google-scholar:](https://scholar.google.com/citations?user=eHd4G2cAAAAJ&hl=en){ aria-label="Yumin Wang on Google Scholar" } [:lucide-globe:](https://yumin-wang.github.io/){ aria-label="Yumin Wang’s personal website" }
+
+</div>
+
+<div id="enmian-chang" class="member-bio" markdown="1">
+
+![Portrait of Enmian Chang](assets/people/enmian-chang.jpg){ .people-portrait width="180" height="240" }
+
+**Enmian Chang** is a Biostatistics Ph.D. student at USC. She joined the lab in 2024. Her research in statistical genetics focuses on using genetic relatedness to conduct fine-mapping with continuous ancestry, and she hopes to use her skills towards furthering medical interventions and biopharmaceutical improvements to human health. In her free time, she loves to read novels, go hiking, and play volleyball/pickleball/Just Dance with friends. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/enmianchang/){ aria-label="Enmian Chang on LinkedIn" }
 
 </div>
 
