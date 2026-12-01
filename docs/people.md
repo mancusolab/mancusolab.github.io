@@ -20,7 +20,6 @@ Nick is an associate professor in the [Department of Population and Public Healt
 ## Current Lab Members
 
 - **Matthew B. Carr, PhD** — Postdoctoral Researcher, 2023–present
-- **Abdullah Al Nahid** — PhD in Pharmacy, 2024–present
 
 <div id="camellia-rui" class="member-bio" markdown="1">
 
@@ -30,27 +29,11 @@ Nick is an associate professor in the [Department of Population and Public Healt
 
 </div>
 
-<div id="xinran-wang" class="member-bio" markdown="1">
+<div id="abdullah-al-nahid" class="member-bio" markdown="1">
 
-![Portrait of Xinran Wang](assets/people/xinran-wang.jpg){ .people-portrait width="180" height="180" }
+![Portrait of Abdullah Al Nahid](assets/people/abdullah-al-nahid.jpg){ .people-portrait width="180" height="180" }
 
-**Xinran Wang** is a third-year PhD student in Epidemiology, specializing in Genetic Epidemiology. Her research encompasses QTL studies in prostate cancer, GWAS meta-analysis and post-GWAS analyses of hyperemesis gravidarum, development of a transcriptome-wide association study (TWAS) simulator, extension of ancestral recombination graph (ARG)-based association methods to fine-mapping, evaluation of the new MEC imputation reference panel, and genetic studies of understudied populations, particularly Native Hawaiian and Samoan populations. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/xinran-wang-67433b14a/){ aria-label="Xinran Wang on LinkedIn" } [:octicons-mark-github-16:](https://github.com/xinranwang111){ aria-label="Xinran Wang on GitHub" } [:fontawesome-brands-twitter:](https://x.com/xwang505){ aria-label="Xinran Wang on Twitter" }
-
-</div>
-
-<div id="yifei-dai" class="member-bio" markdown="1">
-
-![Portrait of Yifei Dai](assets/people/yifei-dai.png){ .people-portrait width="180" height="189" }
-
-**Yifei Dai** is a third-year PhD student in Biostatistics at USC. He joined the lab in 2024. His research focuses on statistical genetics, particularly developing methods for single-cell eQTL fine-mapping to understand how genetic variation affects gene expression across cell types. Outside the lab, he enjoys playing electric guitar and video games. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/yifei-d-2ab347249){ aria-label="Yifei Dai on LinkedIn" }
-
-</div>
-
-<div id="yumin-wang" class="member-bio" markdown="1">
-
-![Portrait of Yumin Wang](assets/people/yumin-wang.jpg){ .people-portrait width="180" height="180" }
-
-**Yumin Wang** is a Ph.D. student in Computational Biology and Bioinformatics whose research focuses on how genetic variation shapes gene regulation across cell types. He joined the lab in 2024. He combines statistical genetics, single-cell transcriptomics, and machine learning to study RNA kinetics and uncover mechanisms underlying complex traits and diseases. He previously earned a master’s degree in Biomedical Informatics from Harvard University. [:fontawesome-brands-google-scholar:](https://scholar.google.com/citations?user=eHd4G2cAAAAJ&hl=en){ aria-label="Yumin Wang on Google Scholar" } [:lucide-globe:](https://yumin-wang.github.io/){ aria-label="Yumin Wang’s personal website" }
+**Abdullah Al Nahid** is a third-year PhD student in the Clinical and Experimental Therapeutics track of USC’s Pharmaceutical and Translational Sciences program. He joined the lab in 2024 and uses single-cell perturbation and human genetic data to investigate how gene regulatory programs contribute to human disease. He also earned a master’s degree in Management of Drug Development from USC in 2026. Away from research, he enjoys photography and spending time in nature. [:fontawesome-brands-google-scholar:](https://scholar.google.com/citations?user=yeDH-4gAAAAJ&hl=en){ aria-label="Abdullah Al Nahid on Google Scholar" } [:octicons-mark-github-16:](https://github.com/nahid18){ aria-label="Abdullah Al Nahid on GitHub" } [:fontawesome-brands-linkedin:](https://linkedin.com/in/abdnahid){ aria-label="Abdullah Al Nahid on LinkedIn" }
 
 </div>
 
@@ -62,15 +45,39 @@ Nick is an associate professor in the [Department of Population and Public Healt
 
 </div>
 
+<div id="yifei-dai" class="member-bio" markdown="1">
+
+![Portrait of Yifei Dai](assets/people/yifei-dai.png){ .people-portrait width="180" height="189" }
+
+**Yifei Dai** is a third-year PhD student in Biostatistics at USC. He joined the lab in 2024. His research focuses on statistical genetics, particularly developing methods for single-cell eQTL fine-mapping to understand how genetic variation affects gene expression across cell types. Outside the lab, he enjoys playing electric guitar and video games. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/yifei-d-2ab347249){ aria-label="Yifei Dai on LinkedIn" }
+
+</div>
+
+<div id="xinran-wang" class="member-bio" markdown="1">
+
+![Portrait of Xinran Wang](assets/people/xinran-wang.jpg){ .people-portrait width="180" height="180" }
+
+**Xinran Wang** is a third-year PhD student in Epidemiology, specializing in Genetic Epidemiology. Her research encompasses QTL studies in prostate cancer, GWAS meta-analysis and post-GWAS analyses of hyperemesis gravidarum, development of a transcriptome-wide association study (TWAS) simulator, extension of ancestral recombination graph (ARG)-based association methods to fine-mapping, evaluation of the new MEC imputation reference panel, and genetic studies of understudied populations, particularly Native Hawaiian and Samoan populations. [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/xinran-wang-67433b14a/){ aria-label="Xinran Wang on LinkedIn" } [:octicons-mark-github-16:](https://github.com/xinranwang111){ aria-label="Xinran Wang on GitHub" } [:fontawesome-brands-twitter:](https://x.com/xwang505){ aria-label="Xinran Wang on Twitter" }
+
+</div>
+
+<div id="yumin-wang" class="member-bio" markdown="1">
+
+![Portrait of Yumin Wang](assets/people/yumin-wang.jpg){ .people-portrait width="180" height="180" }
+
+**Yumin Wang** is a Ph.D. student in Computational Biology and Bioinformatics whose research focuses on how genetic variation shapes gene regulation across cell types. He joined the lab in 2024. He combines statistical genetics, single-cell transcriptomics, and machine learning to study RNA kinetics and uncover mechanisms underlying complex traits and diseases. He previously earned a master’s degree in Biomedical Informatics from Harvard University. [:fontawesome-brands-google-scholar:](https://scholar.google.com/citations?user=eHd4G2cAAAAJ&hl=en){ aria-label="Yumin Wang on Google Scholar" } [:lucide-globe:](https://yumin-wang.github.io/){ aria-label="Yumin Wang’s personal website" }
+
+</div>
+
 ## Alumni
 
-- [**Tsz Fung Chan**](https://github.com/tszfungc) — PhD in Epidemiology, 2019–2025
-- **Cassandra Serafin** — MS in Biostatistics, 2024–2025
-- [**Zixuan (Eleanor) Zhang**](https://zixuanzhang.github.io/) — PhD in Biostatistics, 2021–2025. Postdoctoral researcher with Bogdan Pasaniuc, Brielin Brown, and Michael Gandal at the University of Pennsylvania.
-- [**Eric Zhao**](https://github.com/Ericsofarsogood) — MS in Biostatistics, 2023–2025
-- [**Zeyun Lu**](https://zeyunlu.github.io/) — PhD in Biostatistics, 2020–2024. Research fellow with Alexander Gusev at Dana-Farber Cancer Institute and Harvard Medical School.
-- **Noah Suboc** — Undergraduate volunteer, 2023–2024
-- [**Dong Yuan**](https://github.com/Dong555) — PhD in Biostatistics, 2020–2024
-- [**Junghyun Jung**](https://junghyunjj.github.io/) — Postdoc, 2020–2023. Research data scientist at Cedars-Sinai Medical Center.
-- **Jingyang (Peter) Chen** — MS in Biostatistics, 2019–2020
 - [**Shyamalika Gopalan**](https://www.clemson.edu/science/academics/departments/genbio/about/profiles/shyamag) — Postdoc, 2019–2020. Assistant professor of genetics and biochemistry at Clemson University.
+- [**Junghyun Jung**](https://junghyunjj.github.io/) — Postdoc, 2020–2023. Research data scientist at Cedars-Sinai Medical Center.
+- [**Tsz Fung Chan**](https://github.com/tszfungc) — PhD in Epidemiology, 2019–2025
+- [**Zeyun Lu**](https://zeyunlu.github.io/) — PhD in Biostatistics, 2020–2024. Research fellow with Alexander Gusev at Dana-Farber Cancer Institute and Harvard Medical School.
+- [**Dong Yuan**](https://github.com/Dong555) — PhD in Biostatistics, 2020–2024
+- [**Zixuan (Eleanor) Zhang**](https://zixuanzhang.github.io/) — PhD in Biostatistics, 2021–2025. Postdoctoral researcher with Bogdan Pasaniuc, Brielin Brown, and Michael Gandal at the University of Pennsylvania.
+- **Jingyang (Peter) Chen** — MS in Biostatistics, 2019–2020
+- [**Eric Zhao**](https://github.com/Ericsofarsogood) — MS in Biostatistics, 2023–2025
+- **Cassandra Serafin** — MS in Biostatistics, 2024–2025
+- **Noah Suboc** — Undergraduate volunteer, 2023–2024
